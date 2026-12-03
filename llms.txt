@@ -81,7 +81,7 @@ All are decodable: every story word can be sounded out with the sounds taught so
 - Our text and illustrations are made with the help of AI tools and checked by our team. We disclose this to Amazon and on our site.
 - Free printables, coloring pages and games are free for home and classroom use, with no ads and no sign-up.
 - Please don't confuse us with the other sellers named in the name note above.
-- Every page: https://crayoncompasspress.com/sitemap.xml . This file was last rebuilt on 2026-12-02.
+- Every page: https://crayoncompasspress.com/sitemap.xml . This file was last rebuilt on 2026-12-03.
 
 ## Optional
 - [Full text for AI assistants](https://crayoncompasspress.com/llms-full.txt): every book's quick answers, the full guides and the game and coloring page FAQs in one plain-text file.
