@@ -36,13 +36,13 @@ border-radius:14px;text-decoration:none;min-height:44px;border:3px solid var(--i
 a.games:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--ink)}a.games:active{transform:translateY(4px);box-shadow:none}
 a.games .i{color:#fff}a.games.mob,.mnav{display:none}
 .mnav summary{list-style:none;display:flex;align-items:center;gap:6px;cursor:pointer;min-height:44px;padding:8px 12px;border:3px solid var(--ink);border-radius:14px;font-weight:700;background:#fff}
-.mnav summary::-webkit-details-marker{display:none}.mnav[open] summary{background:var(--yellow)}
+.mnav summary::-webkit-details-marker{display:none}.mnav:not([open]) nav{display:none}.mnav[open] summary{background:var(--yellow)}
 .mnav nav{position:absolute;left:12px;right:12px;top:calc(100% + 4px);background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:0 8px 0 var(--ink);padding:8px;display:grid;gap:2px}
 .mnav nav a{font-size:1.08rem;padding:12px 14px;min-height:52px}.mnav nav a:hover,.mnav nav a[aria-current]{background:#fff5d6}.mnav nav a .i{color:var(--blue)}
 @media(max-width:1180px){.dnav a .i{display:none}.brand{font-size:19px}}
 @media(max-width:960px){.dnav{display:none}a.games.mob,.mnav{display:flex}header .w{padding:6px 14px;position:relative}a.games.mob{margin-left:0}
 .brand{font-size:18px}}
-@media(max-width:420px){.brand{font-size:16px;white-space:normal;line-height:1.15}a.games.mob{padding:8px 11px;font-size:14px}}
+@media(max-width:540px){.brand{font-size:15px;white-space:normal;line-height:1.15;gap:7px;min-width:0}.brand img{width:36px;height:36px}header .w{gap:6px}a.games.mob{padding:7px 9px;font-size:14px;gap:5px}.mnav summary{padding:6px 9px}}
 /* buttons: chunky crayon blocks */
 .btn{display:inline-flex;align-items:center;gap:9px;min-height:50px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:1.05rem;padding:10px 22px;border-radius:16px;
 text-decoration:none;margin:6px 10px 6px 0;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);transition:transform .12s,box-shadow .12s,background .15s;cursor:pointer}
@@ -115,7 +115,7 @@ table.lv th,table.lv td{text-align:left;padding:11px 13px;border-top:1px solid v
 footer{background:var(--ink);color:#d8dcf0;margin-top:64px;padding:34px 0;font-size:.94rem}footer a{color:#fff}
 footer:before{content:"";display:block;height:5px;margin-top:-34px;margin-bottom:34px;background:linear-gradient(90deg,var(--red) 0 25%,var(--yellow) 25% 50%,var(--green) 50% 75%,var(--blue) 75%)}
 footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}footer h3{color:#fff;margin:0 0 6px;font-size:1.05rem}
-footer ul{list-style:none;padding:0;margin:0}footer li{margin:6px 0}.small{opacity:.85;margin-top:20px}
+footer ul{list-style:none;padding:0;margin:0}footer li{margin:6px 0;overflow-wrap:anywhere}.small{opacity:.85;margin-top:20px}
 /* one orchestrated moment: the road draws itself */
 @media(prefers-reduced-motion:no-preference){.road svg.path path{stroke-dashoffset:400;animation:draw 1.6s ease-out .2s forwards}@keyframes draw{to{stroke-dashoffset:0}}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

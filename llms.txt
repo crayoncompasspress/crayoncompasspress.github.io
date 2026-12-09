@@ -54,6 +54,7 @@ All are decodable: every story word can be sounded out with the sounds taught so
 - [Quiet Christmas activities for kids ages 3 to 6: at home, in the car, on a plane and at a restaurant](https://crayoncompasspress.com/guides/quiet-christmas-activities-for-kids.html): Quiet, screen-free Christmas activities for ages 3-6 at home, in the car, on a plane or at a restaurant, with a packing checklist and free printables.
 - [Winter break reading plan for kindergarteners: 10 minutes a day](https://crayoncompasspress.com/guides/winter-break-reading-plan-kindergarten.html): A 10-minute-a-day winter break reading plan for kindergarten: quick reading activities, a two-week schedule, and a free printable bingo and reading log.
 - [What comes after CVC words? The next phonics steps, in order](https://crayoncompasspress.com/guides/what-comes-after-cvc-words.html): What to teach after CVC words, in order: digraphs, blends, two-part words, silent e and vowel teams, with a readiness check and example words.
+- [Which letter sounds should you teach first? (And why not A to Z)](https://crayoncompasspress.com/guides/which-letter-sounds-to-teach-first.html): Start with s, a, t, p, i and n so your child can blend real words early. Includes the 6-group teaching order, clean sound tips and a 10-minute routine.
 
 ## Free coloring pages (3 levels each: easy ages 2-4, medium 5-7, detailed 8-12)
 - [All free coloring pages](https://crayoncompasspress.com/coloring-pages/)
@@ -82,7 +83,7 @@ All are decodable: every story word can be sounded out with the sounds taught so
 - Our text and illustrations are made with the help of AI tools and checked by our team. We disclose this to Amazon and on our site.
 - Free printables, coloring pages and games are free for home and classroom use, with no ads and no sign-up.
 - Please don't confuse us with the other sellers named in the name note above.
-- Every page: https://crayoncompasspress.com/sitemap.xml . This file was last rebuilt on 2026-12-07.
+- Every page: https://crayoncompasspress.com/sitemap.xml . This file was last rebuilt on 2026-12-09.
 
 ## Optional
 - [Full text for AI assistants](https://crayoncompasspress.com/llms-full.txt): every book's quick answers, the full guides and the game and coloring page FAQs in one plain-text file.
