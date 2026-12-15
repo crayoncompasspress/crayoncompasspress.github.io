@@ -66,6 +66,12 @@ All are decodable: every story word can be sounded out with the sounds taught so
 - [Penguin coloring pages](https://crayoncompasspress.com/coloring-pages/penguin-coloring-pages.html): Free printable penguin coloring pages in 3 levels: a simple penguin in a hat for toddlers, an icy scene for ages 5-7 and a detailed page for ages 8-12.
 - [Christmas ornaments coloring pages](https://crayoncompasspress.com/coloring-pages/christmas-ornaments-coloring-pages.html): Free printable Christmas ornament coloring pages in 3 levels: big simple ornaments for toddlers up to detailed patterned ornaments for ages 8-12.
 - [Polar bear coloring pages](https://crayoncompasspress.com/coloring-pages/polar-bear-coloring-pages.html): Free printable polar bear coloring pages in 3 levels: a simple cub for toddlers, a snowy scene for ages 5-7 and a detailed page for ages 8-12.
+- [Heart coloring pages](https://crayoncompasspress.com/coloring-pages/heart-coloring-pages.html): Free printable heart coloring pages for Valentine's Day in 3 levels: a simple heart for toddlers, a heart with flowers for ages 5-7 and a detailed pattern for 8-12.
+- [Valentine's Day bear coloring pages](https://crayoncompasspress.com/coloring-pages/valentines-day-coloring-pages.html): Free printable Valentine's Day coloring pages: a teddy bear holding a heart in 3 levels, from simple toddler outlines to a detailed scene for ages 8-12.
+- [Cupid coloring pages](https://crayoncompasspress.com/coloring-pages/cupid-coloring-pages.html): Free printable cupid coloring pages for Valentine's Day in 3 levels: a simple cupid for toddlers, a cupid in the clouds for 5-7 and a detailed scene for 8-12.
+- [Snowflake coloring pages](https://crayoncompasspress.com/coloring-pages/snowflake-coloring-pages.html): Free printable snowflake coloring pages in 3 levels: three big snowflakes for toddlers, a page of patterned flakes for 5-7 and a detailed winter design for 8-12.
+- [Mittens coloring pages](https://crayoncompasspress.com/coloring-pages/mitten-coloring-pages.html): Free printable mitten coloring pages in 3 levels: simple mittens with hearts for toddlers, patterned mittens for ages 5-7 and detailed knitted mittens for 8-12.
+- [Sledding coloring pages](https://crayoncompasspress.com/coloring-pages/sledding-coloring-pages.html): Free printable sledding coloring pages in 3 levels: a simple sled ride for toddlers, a snowy hill scene for ages 5-7 and a detailed winter village for 8-12.
 
 ## Free decodable readers (printable 8-page books, kindergarten)
 - [All free phonics readers](https://crayoncompasspress.com/free-phonics-readers/)
@@ -86,7 +92,7 @@ All are decodable: every story word can be sounded out with the sounds taught so
 - Our text and illustrations are made with the help of AI tools and checked by our team. We disclose this to Amazon and on our site.
 - Free printables, coloring pages and games are free for home and classroom use, with no ads and no sign-up.
 - Please don't confuse us with the other sellers named in the name note above.
-- Every page: https://crayoncompasspress.com/sitemap.xml . This file was last rebuilt on 2026-12-15.
+- Every page: https://crayoncompasspress.com/sitemap.xml . This file was last rebuilt on 2026-12-16.
 
 ## Optional
 - [Full text for AI assistants](https://crayoncompasspress.com/llms-full.txt): every book's quick answers, the full guides and the game and coloring page FAQs in one plain-text file.
